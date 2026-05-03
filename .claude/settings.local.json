@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python main.py --help)",
+      "Bash(mkdir -p /tmp/test_organize)",
+      "Bash(cp main.py /tmp/test_organize/report.pdf)",
+      "Bash(cp main.py /tmp/test_organize/photo.jpg)",
+      "Bash(cp main.py /tmp/test_organize/photo_copy.jpg)",
+      "Bash(cp main.py /tmp/test_organize/clip.mp4)",
+      "Bash(python main.py /tmp/test_organize --remove-duplicates --dry-run)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
