@@ -57,15 +57,16 @@ No packages to install. That's it.
 
 ### GUI mode (default)
 
-Double-click `main.py` or run without arguments:
+**Double-click `launch.pyw`** to open the window directly, with no terminal.
+
+Or run from the command line:
 
 ```bash
 python main.py
-```
-
-```bash
 python main.py --gui
 ```
+
+> `launch.pyw` uses `pythonw.exe` on Windows, which suppresses the console window entirely. `main.py` always opens a terminal — use it for CLI only.
 
 The GUI lets you:
 1. Click **Browse...** to select a folder
